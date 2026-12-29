@@ -139,6 +139,7 @@ export default function Home() {
       )}
       {screen === 'tiebreaker' && <TieBreakerScreen candidates={tieCandidates} isResolving={isResolvingTie} choose={(type) => void resolveTie(type)} />}
       {screen === 'result' && <ResultScreen types={winners} secondaryTypes={secondaryTypes} tieBreakReason={tieBreakReason} answers={answers} restart={start} />}
+      <p className="site-copyright">© THEBOX. All rights reserved.</p>
     </main>
   );
 }
